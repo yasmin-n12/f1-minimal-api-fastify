@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Ferrari",
+    "base": "Maranello, Italy",
+    "drivers": ["Charles Leclerc", "Lewis Hamilton"]
+  },
+  {
+    "id": 2,
+    "name": "Red Bull Racing",
+    "base": "Milton Keynes, United Kingdom",
+    "drivers": ["Max Verstappen", "Liam Lawson"]
+  },
+  {
+    "id": 3,
+    "name": "McLaren",
+    "base": "Woking, United Kingdom",
+    "drivers": ["Lando Norris", "Oscar Piastri"]
+  }
+]
